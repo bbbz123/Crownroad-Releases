@@ -6,40 +6,40 @@
 
 **[下载最新版本](https://github.com/bbbz123/Crownroad-Releases/releases/latest)**　·　[全部版本](https://github.com/bbbz123/Crownroad-Releases/releases)
 
-| 平台 | 安装包 | 启动方式 |
-| --- | --- | --- |
-| PICO 一体机（PICO 4 Ultra / PICO OS） | Releases 中的 Android arm64 APK | 通过 PICO 开发者工具、PICO CLI 或 ADB 侧载安装到头显 |
+| 平台 | 安装包 | 包名 | 启动方式 |
+| --- | --- | --- | --- |
+| PICO 一体机（PICO 4 Ultra / PICO OS） | Releases 中的单文件 Android arm64 APK | `com.bbbz123.crownroad` | 下载单个 `.apk` 后通过 PICO 开发者工具、PICO 互联或 ADB 直接安装到头显 |
 
-> 正式 Demo 安装包打包完成后将第一时间发布至本仓库 **Releases** 页面。GitHub 自动生成的 Source code 压缩包仅包含本页展示与说明。
+> 安装包已内置全部游戏资源（单文件 APK，无需额外拷贝 OBB）。各版本的 `SHA256SUMS.txt` 可用于校验文件完整性。GitHub 自动生成的 Source code 压缩包仅包含本页展示与说明。
 
 ---
 
 ## 实机画面
 
-### 王冠讲台与战役选关
-选择战役存档与难度，抬起桌上的王冠戴向额前即可入局；右下角内置「手势练习」引导，方便先熟悉裸手按压与抓取手感。
+### 1. 王冠讲台与开始界面
+选择战役地图与难度，抬起桌上的王冠戴向额前即可入局；右下角内置「手势练习」引导，方便先熟悉裸手按压与抓取手感。
 
-![王冠讲台与战役选关](docs/screenshots/01-start-podium.png)
+![王冠讲台与开始界面](docs/screenshots/01-start-screen.png)
 
-### 沉浸式桌面微缩沙盘
-整张沙盘可随手拉近、推远、缩放与旋转；腰前塔架收纳可建造棋子与援军号角，随时掌握波次进度与村防状态。
+### 2. 第一关 · 桌面放塔布防
+进入「1-1 村间小道」，从腰前塔架捏起箭塔棋子，放到道路旁的高亮格位即可完成布防。
 
-![桌面微缩沙盘](docs/screenshots/02-tabletop-board.jpg)
+![第一关桌面放塔布防](docs/screenshots/02-level1-placement.png)
 
-### 实时防线交锋
-箭塔、兵营、火炮、奥术塔等 14 类防御塔协同作战，微缩士兵会在路线上拦截敌军，展现立体战场攻防。
+### 3. 第一章 Boss 战 · 林渊巨魔激战
+「1-4 伐木林地」最终波次【林渊巨魔登场】，多座箭塔、兵营、火炮与飞斧台协同守桥，展开焦灼的攻防对决。
 
-![实时防线交锋](docs/screenshots/03-combat-closeup.png)
+![第一章Boss林渊巨魔激战](docs/screenshots/03-chapter1-boss.png)
 
-### 立体树脂升级与策略菜单
-伸手轻触已建防御塔即可唤出立体按钮，选择分支进化、目标优先级或出售回款，全程无需繁琐平面菜单。
+### 4. 一线天峡谷 · 暗夜点亮破隐
+「2-3 一线天峡谷」夜战模式，架起烽火哨塔照亮高地与暗夜狼群，在光影交错的峡谷中守住防线。
 
-![立体树脂升级菜单](docs/screenshots/04-tower-upgrade.png)
+![一线天峡谷夜晚](docs/screenshots/04-needlepass-night.png)
 
-### 多章节水陆战役地图
-收录 9 张风格各异的微缩沙盘（村间小道、稻田村落、水磨溪畔、运河渡口、劫掠官道、双桥镇等），支持水路战船与多路布防。
+### 5. 流浪法师·艾琳剧情演出
+「2-1 运河渡口」开场剧情，流浪法师·艾琳立身沙盘之上与玩家对话，开启水陆协同与 3 级塔进阶篇章。
 
-![运河水陆沙盘](docs/screenshots/05-canal-map.png)
+![艾琳剧情对话](docs/screenshots/05-eileen-dialogue.png)
 
 ---
 
